@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mahadiuls-portfolio.netlify.app"),
+  metadataBase: new URL("https://mahadiul-hasan.vercel.app"),
   title: "Mahadiul Hasan — Full-Stack Developer",
   description:
     "Full-Stack Developer (Next.js · Node.js · TypeScript · Laravel) — I build e-commerce platforms, CRMs and microservice platforms for businesses in Bangladesh & worldwide.",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Mahadiul Hasan" }],
   openGraph: {
     type: "website",
-    url: "https://mahadiuls-portfolio.netlify.app/",
+    url: "https://mahadiul-hasan.vercel.app/",
     siteName: "Mahadiul Hasan — Portfolio",
     title: "Mahadiul Hasan — Full-Stack Developer",
     description:
