@@ -163,8 +163,14 @@ export default function Home() {
               </ul>
             </div>
 
-            <div className="hero-card" aria-hidden="true">
-              <div className="hero-monogram">MH</div>
+            <div className="hero-card">
+                            <img
+                className="hero-photo"
+                src="/profile.jpg"
+                alt="Mahadiul Hasan"
+                width={460}
+                height={460}
+              />
               <p className="hero-card-name">Mahadiul Hasan</p>
               <p className="hero-card-sub">Full-Stack Developer</p>
             </div>

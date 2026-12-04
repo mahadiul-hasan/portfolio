@@ -302,6 +302,17 @@ ul {
   background: rgba(47, 212, 101, 0.05);
 }
 
+.hero-photo {
+  width: 168px;
+  height: 168px;
+  margin: 0 auto 1.6rem;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  display: block;
+  object-fit: cover;
+  background: rgba(47, 212, 101, 0.05);
+}
+
 .hero-card-name {
   font-size: 1.3rem;
   font-weight: 800;
