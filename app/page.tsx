@@ -1,7 +1,7 @@
 import Nav from "@/components/Nav";
 
 const WHATSAPP = "https://wa.me/8801773826249";
-const EMAIL = "mahadiul09@gmail.com";
+const EMAIL = "mdmahadiulhasan@gmail.com";
 const GITHUB = "https://github.com/mahadiul-hasan";
 const LINKEDIN = "https://www.linkedin.com/in/mahadiul-hasan";
 

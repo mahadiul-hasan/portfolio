@@ -26,6 +26,6 @@ cPanel, …).
 ## Contact
 
 - WhatsApp: https://wa.me/8801773826249
-- Email: mahadiul09@gmail.com
+- Email: mdmahadiulhasan@gmail.com
 - GitHub: https://github.com/mahadiul-hasan
 - LinkedIn: https://www.linkedin.com/in/mahadiul-hasan
