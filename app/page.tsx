@@ -30,6 +30,8 @@ type Project = {
   linkLabel: string;
   href: string;
   external?: boolean;
+  image: string;
+  imageAlt: string;
 };
 
 const PROJECTS: Project[] = [
@@ -41,6 +43,8 @@ const PROJECTS: Project[] = [
     linkLabel: "View Product",
     // TODO: point to the CRM landing page once it goes live.
     href: "#",
+    image: "/projects/crm.webp",
+    imageAlt: "BD SME CRM dashboard preview",
   },
   {
     title: "Multi-vendor E-commerce",
@@ -50,6 +54,8 @@ const PROJECTS: Project[] = [
     linkLabel: "GitHub",
     href: "https://github.com/mahadiul-hasan/Multi-vendor-Micro-service-E-commerce",
     external: true,
+    image: "/projects/ecommerce.webp",
+    imageAlt: "Multi-vendor E-commerce platform preview",
   },
   {
     title: "Digital Products Store",
@@ -58,6 +64,8 @@ const PROJECTS: Project[] = [
       "A storefront for selling digital products with secure file delivery (signed URLs, SHA-256 checks), zero-trust server-side pricing and Stripe payments — built for shared hosting.",
     linkLabel: "Case Study",
     href: "#contact",
+    image: "/projects/store.webp",
+    imageAlt: "Digital Products Store storefront preview",
   },
 ];
 
@@ -164,7 +172,7 @@ export default function Home() {
             </div>
 
             <div className="hero-card">
-                            <img
+              <img
                 className="hero-photo"
                 src="/profile.jpg"
                 alt="Mahadiul Hasan"
@@ -201,9 +209,14 @@ export default function Home() {
             <div className="card-grid">
               {PROJECTS.map((p) => (
                 <article className="card project-card" key={p.title}>
-                  <div className="project-thumb" aria-hidden="true">
-                    <span>{p.title.split(" ").map((w) => w[0]).slice(0, 3).join("")}</span>
-                  </div>
+                  <img
+                    className="project-img"
+                    src={p.image}
+                    alt={p.imageAlt}
+                    width={880}
+                    height={587}
+                    loading="lazy"
+                  />
                   <h3>{p.title}</h3>
                   <p className="project-stack">{p.stack}</p>
                   <p className="card-text">{p.blurb}</p>

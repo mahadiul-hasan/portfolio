@@ -386,22 +386,17 @@ ul {
   font-size: 0.97rem;
 }
 
-.project-thumb {
-  height: 150px;
-  border-radius: 10px;
-  margin-bottom: 0.6rem;
-  background:
-    radial-gradient(20rem 10rem at 20% 0%, rgba(47, 212, 101, 0.14), transparent 55%),
-    linear-gradient(150deg, #122544, #0a1526);
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--mono);
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--accent);
-  letter-spacing: 0.08em;
+.project-img {
+  display: block;
+  width: calc(100% + 3.6rem);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin: -1.8rem -1.8rem 0.4rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
 }
 
 .project-stack {
